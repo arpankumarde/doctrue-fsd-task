@@ -9,6 +9,7 @@ datasource db {
 
 model Lead {
   id    String @unique @default(uuid())
+  name  String
   phone String
   email String
 }
@@ -17,4 +18,5 @@ model Content {
   id          String @unique @default(uuid())
   title       String
   description String
+  addons      Json[] @default([])
 }
