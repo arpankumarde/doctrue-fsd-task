@@ -1,0 +1,13 @@
+{
+  "signature": "@2025 Acme Co. All rights reserved.",
+  "items": [
+    {
+      "label": "Privacy Policy",
+      "link": "/"
+    },
+    {
+      "label": "Terms of Service",
+      "link": "/"
+    }
+  ]
+}
