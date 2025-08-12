@@ -20,7 +20,7 @@ app.get("/content", async (req, res) => {
     return res.json({ success: true, data: content });
   } catch (error) {
     console.log(error);
-    return res.json({ success: true, error: "Failed to fetch content" });
+    return res.json({ success: false, error: "Failed to fetch content" });
   }
 });
 
@@ -45,7 +45,7 @@ app.post("/lead", async (req, res) => {
     return res.json({ success: true, data: lead });
   } catch (error) {
     console.log(error);
-    return res.json({ success: true, error: "Failed to submit form" });
+    return res.json({ success: false, error: "Failed to submit form" });
   }
 });
 
@@ -55,7 +55,7 @@ app.get("/admin/lead", async (req, res) => {
     return res.json({ success: true, data: content });
   } catch (error) {
     console.log(error);
-    return res.json({ success: true, error: "Failed to fetch leads" });
+    return res.json({ success: false, error: "Failed to fetch leads" });
   }
 });
 
